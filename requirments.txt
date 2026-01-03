@@ -1,0 +1,6 @@
+instagrapi
+requests
+beautifulsoup4
+moviepy
+flask
+gunicorn
